@@ -1,0 +1,32 @@
+Secret Message Sharing App
+- user enters a message
+- user shares message with anyone through link
+- recipiant may make a secret message too
+
+setting up
+- html work uses the Materialized api, css stuff
+
+Encode
+- use built in base64 encoding.
+- char codes ascii and base64
+- ascii char => char code => 8 digit binary => join all together 24 digit
+=> groups of 6 chars => each group convert to char => join char together
+
+Encoding input string
+- use function btoa(), then atob() to decode
+
+URL
+- domain
+- path
+- query string
+- hash/fragment: for browser to use
+- save encrypted string in hash
+
+Working with URL
+- can use window.location to find current url
+- maybe good with gitHub and deployment
+
+Decode 
+- see if there's a message in the browser
+- decode if so
+- acess hash with window.location.hash
